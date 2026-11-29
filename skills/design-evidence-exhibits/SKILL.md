@@ -21,3 +21,9 @@ Use the table as examples. Search beyond it when the baseline hides an important
 | What explains a qualitative difference? | Case-by-theme evidence matrix, annotated process map, paired case excerpt | Cite observations at the cell or exhibit. Distinguish absence of evidence from observed absence. Avoid converting anecdotes to prevalence. |
 
 Test the headline against the marks alone. “Pricing improved cash” needs evidence connecting both; two parallel time series establish co-movement. If grouping exhibits, give each a different question such as magnitude, distribution and decision implication. Use common scales when comparing panels, zero for bar lengths, and clear boundaries between actuals and scenarios. Show the denominator beside a rate and units near the marks. Direct-label a hinge point or exception. Encode meaning redundantly for grayscale. Place a source immediately beneath every exhibit with issuer or author, period, document and page/table or URL. Identify own calculations and material assumptions there. Never fabricate precision, causal attribution, or a missing component to make a chart work.
+
+## External editorial references
+
+Use the [Financial Times Visual Vocabulary](https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md) when the comparison remains ambiguous. Name the relationship first, explore a mark suited to it, then compare against the simplest candidate at final size. A rank change and a widening absolute gap can justify different exhibits from the same table.
+
+For finance comparisons, consult the [International Business Communication Standards](https://www.ibcs.com/standards/). Keep actual, plan and forecast distinguishable across pages and in grayscale. Label scenario boundaries, units and whether a variance helps or hurts the business. A positive expense variance may be adverse. Preserve client conventions when they communicate these distinctions clearly.

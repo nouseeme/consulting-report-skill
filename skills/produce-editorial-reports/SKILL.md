@@ -6,6 +6,10 @@ description: Turn reports, filings, spreadsheets, interviews, or mixed sources i
 
 Deliver the requested artifact. Use design-evidence-exhibits to develop the charts and review-editorial-layout to inspect the export. Resolve skills by name. Use render-editorial-deliverables for production. Use host-specific PDF, presentation or Figma guidance when it is available and relevant. Keep intermediate notes private unless an audit trail is requested.
 
+## Research and verify before writing
+
+Start from the reader's question and the original material. Apply the [research and verification workflow](references/research-and-verification.md) before committing to a headline. Reopen the evidence during final proof to check that the published values and interpretation survived editing.
+
 ## Select a reporting framework
 
 Read [Consulting frameworks](references/consulting-frameworks.md) when structuring a new report or revising its argument. Choose the communication structure and analytical lens separately. Record the decision, why this lens fits, and the evidence that could change the answer. Use the resulting findings as titles. During review, check that a reader can recover the recommendation, rationale, uncertainty and next decision from the headlines and exhibits alone.

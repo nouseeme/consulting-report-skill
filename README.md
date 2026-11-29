@@ -39,3 +39,15 @@ For Claude Code, use `.claude/skills` in the first line. These commands update a
 > Use Editorial Report Studio to turn these sources into a one-page A4 brief for the finance director. Lead with the pricing decision, test two possible explanations, and cite the source directly beneath each chart. Export a PDF and inspect the rendered page.
 
 For an existing deck, ask Evidence Exhibit Design to rework one exhibit or Editorial Layout Review to inspect the exported pages. The host agent needs access to the source files and appropriate tools for the requested output. Visual proofing requires a renderer and image viewer. Figma delivery requires access to the target design file.
+
+## Research and editorial references
+
+Editorial Report Studio uses a [research and verification workflow](skills/produce-editorial-reports/references/research-and-verification.md) to locate primary evidence, reconstruct calculations and trace published exhibits back to their sources.
+
+- Use the Financial Times chart catalog when selecting a visual encoding. [FT Visual Vocabulary](https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md)
+- Use consistent financial scenario and variance conventions across a report. [IBCS Standards](https://www.ibcs.com/standards/)
+- Use the optional design critique for typography, hierarchy and generic composition. [Impeccable](https://github.com/pbakaus/impeccable)
+
+## Licensing
+
+The linked references and optional software are maintained by their respective publishers and remain subject to their own terms. This distribution contains original workflow guidance and links to the upstream projects.

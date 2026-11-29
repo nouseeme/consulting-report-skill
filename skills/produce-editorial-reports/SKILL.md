@@ -23,6 +23,10 @@ Treat the reference as a starting set. For a consequential decision, compare a s
 3. Write a provisional answer in one sentence. Underneath it, place the distinct reasons a reader would need to accept it. Use a common organizing dimension for sibling categories when claiming MECE. Test for overlaps, omissions and apparent drivers that are merely outcomes. For qualitative evidence preserve contrary cases, sampling limits and the speaker's meaning. Qualify the headline if the evidence supports a narrower statement.
 4. Storyboard each section as conclusion → evidence → interpretation. Give each exhibit a specific job. Combine several under one synthesized title when they establish different parts of the same conclusion. Read the headlines in sequence. They should communicate the argument unaided. Use a short editorial paragraph to explain why the evidence matters or where the conclusion stops.
 
+## Commission an independent review
+
+When the first complete draft and exhibits are ready, run the [independent evidence and storyline review](references/independent-review.md) before finalizing layout. Spawn a fresh, isolated subagent. Collect its evidence-first findings before revealing the author’s conclusions. Have it test each chart against the headline, check the issue tree and recommendation, and recheck material revisions. Disclose incomplete independent review when the host cannot delegate.
+
 ## Compose for the reading situation
 
 Inspect supplied visual references as rendered pages. Identify reusable choices in the grid, hierarchy, chart grouping, and typography. Respect the client's brand and asset provenance. Keep a requested logo subordinate to the headline. Prefer original composition; use imagery only when it carries evidence or fulfills the brief.

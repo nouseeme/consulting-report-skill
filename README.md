@@ -15,6 +15,8 @@ Start with Editorial Report Studio. It calls on Evidence Exhibit Design for char
 
 The framework and chart catalogs are starting points. Compare candidates against the decision, check their assumptions against the data, and test the strongest exhibit at its intended reading size. Stop when another method would add no new decision-relevant evidence.
 
+A complete draft receives an [independent evidence and storyline review](skills/produce-editorial-reports/references/independent-review.md) before final layout. A fresh subagent interprets the exhibits before seeing the headlines, verifies sources and calculations, tests the issue tree and recommendation, and proposes a replacement exhibit for unsupported claims. Independent review requires a host capable of isolated delegation. Hosts without it identify the review as pending.
+
 ## Install
 
 With Node.js 22.20 or later, run the following in your project and select the four skills and your agent. Use `npx skills check` and `npx skills update` for updates.

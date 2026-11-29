@@ -22,6 +22,10 @@ Use the table as examples. Search beyond it when the baseline hides an important
 
 Test the headline against the marks alone. “Pricing improved cash” needs evidence connecting both; two parallel time series establish co-movement. If grouping exhibits, give each a different question such as magnitude, distribution and decision implication. Use common scales when comparing panels, zero for bar lengths, and clear boundaries between actuals and scenarios. Show the denominator beside a rate and units near the marks. Direct-label a hinge point or exception. Encode meaning redundantly for grayscale. Place a source immediately beneath every exhibit with issuer or author, period, document and page/table or URL. Identify own calculations and material assumptions there. Never fabricate precision, causal attribution, or a missing component to make a chart work.
 
+## Apply the local exhibit guides
+
+Read [Choose an exhibit](references/chart-selection.md) when selecting charts. For a financial comparison also apply [Financial exhibit notation](references/financial-notation.md) before styling. Both guides travel with this skill and can be used offline.
+
 ## External editorial references
 
 Use the [Financial Times Visual Vocabulary](https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md) when the comparison remains ambiguous. Name the relationship first, explore a mark suited to it, then compare against the simplest candidate at final size. A rank change and a widening absolute gap can justify different exhibits from the same table.

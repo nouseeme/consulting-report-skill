@@ -17,6 +17,15 @@ The framework and chart catalogs are starting points. Compare candidates against
 
 ## Install
 
+With Node.js 22.20 or later, run the following in your project and select the four skills and your agent. Use `npx skills check` and `npx skills update` for updates.
+
+```sh
+npx skills add nouseeme/consulting-report-skill
+```
+
+For manual installation, follow the steps below.
+
+
 Copy the four folders inside `skills/` into the appropriate directory. Keep each folder intact, including the [consulting frameworks reference](skills/produce-editorial-reports/references/consulting-frameworks.md).
 
 | Agent | One project | All local projects |
@@ -44,6 +53,8 @@ For an existing deck, ask Evidence Exhibit Design to rework one exhibit or Edito
 
 Editorial Report Studio uses a [research and verification workflow](skills/produce-editorial-reports/references/research-and-verification.md) to locate primary evidence, reconstruct calculations and trace published exhibits back to their sources.
 
+The [local chart-selection guide](skills/design-evidence-exhibits/references/chart-selection.md) covers nine comparison questions and worked exhibit choices. The [local financial notation guide](skills/design-evidence-exhibits/references/financial-notation.md) covers scenarios, signs, units and reconciliation. Both are installed with Evidence Exhibit Design and work offline. The review skill also includes an offline layout critique.
+
 - Use the Financial Times chart catalog when selecting a visual encoding. [FT Visual Vocabulary](https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md)
 - Use consistent financial scenario and variance conventions across a report. [IBCS Standards](https://www.ibcs.com/standards/)
 - Use the optional design critique for typography, hierarchy and generic composition. [Impeccable](https://github.com/pbakaus/impeccable)
@@ -55,3 +66,5 @@ Copyright 2026 Noufal Rizka.
 The original materials in this repository are licensed under the [Apache License, Version 2.0](LICENSE). Include the license when redistributing the pack or its adaptations.
 
 Financial Times Visual Vocabulary and IBCS Standards are linked references. Impeccable is an optional upstream skill that can be installed separately. Each upstream work remains subject to its publisher's terms.
+
+See [third-party notices and upstream licenses](THIRD_PARTY_NOTICES.md) for the scope of each external reference.

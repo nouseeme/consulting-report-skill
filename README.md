@@ -50,4 +50,8 @@ Editorial Report Studio uses a [research and verification workflow](skills/produ
 
 ## Licensing
 
-The linked references and optional software are maintained by their respective publishers and remain subject to their own terms. This distribution contains original workflow guidance and links to the upstream projects.
+Copyright 2026 Noufal Rizka.
+
+The original materials in this repository are licensed under the [Apache License, Version 2.0](LICENSE). Include the license when redistributing the pack or its adaptations.
+
+Financial Times Visual Vocabulary and IBCS Standards are linked references. Impeccable is an optional upstream skill that can be installed separately. Each upstream work remains subject to its publisher's terms.

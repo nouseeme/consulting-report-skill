@@ -1,7 +1,7 @@
 interface:
   display_name: Evidence Exhibit Design
   short_description: Explore and verify charts for editorial reports
-  default_prompt: Use $design-evidence-exhibits to Explore and verify charts for editorial
+  default_prompt: Use $design-evidence-exhibits to explore and verify charts for editorial
     reports using my supplied material.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg

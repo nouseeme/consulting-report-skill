@@ -1,7 +1,7 @@
 interface:
   display_name: Editorial Report Studio
   short_description: Turn evidence into briefs, articles, and decks
-  default_prompt: Use $produce-editorial-reports to Turn evidence into briefs, articles,
+  default_prompt: Use $produce-editorial-reports to turn evidence into briefs, articles,
     and decks using my supplied material.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg

@@ -4,7 +4,7 @@ description: Turn reports, filings, spreadsheets, interviews, or mixed sources i
 ---
 # Editorial Report Studio
 
-Deliver the requested artifact. Use design-evidence-exhibits to develop the charts and review-editorial-layout to inspect the export. Resolve skills by name. Use render-editorial-deliverables for production. Use host-specific PDF, presentation or Figma guidance when it is available and relevant. Keep intermediate notes private unless an audit trail is requested.
+Deliver the requested artifact. Resolve sibling skills by name: use `design-evidence-exhibits` to develop the charts, `render-editorial-deliverables` for production, and `review-editorial-layout` to inspect the export. Use host-specific PDF, presentation or Figma guidance when it is available and relevant. Keep intermediate notes private unless an audit trail is requested.
 
 ## Research and verify before writing
 

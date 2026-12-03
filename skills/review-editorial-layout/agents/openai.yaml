@@ -1,7 +1,7 @@
 interface:
   display_name: Editorial Layout Review
   short_description: Inspect and refine rendered reports in three passes
-  default_prompt: Use $review-editorial-layout to Inspect and refine rendered reports
+  default_prompt: Use $review-editorial-layout to inspect and refine rendered reports
     in three passes using my supplied material.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg

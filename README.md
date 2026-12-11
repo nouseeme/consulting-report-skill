@@ -74,10 +74,10 @@ For an existing deck, ask **Evidence Exhibit Design** (`design-evidence-exhibits
 
 | Reference | Bundled with | Purpose |
 | --- | --- | --- |
-| [Consulting frameworks](skills/produce-editorial-reports/references/consulting-frameworks.md) | `produce-editorial-reports` | Communication structures (Pyramid Principle, SCQA/SCR, MECE) and analytical lenses mapped to business decisions. |
+| [Consulting frameworks](skills/produce-editorial-reports/references/consulting-frameworks.md) | `produce-editorial-reports` | Brief modes (review, diagnostic, evaluative, strategic, compile/restyle), communication structures (Pyramid Principle, SCQA/SCR, MECE, adaptive seven-step problem solving), and analytical lenses. |
 | [Research and verification](skills/produce-editorial-reports/references/research-and-verification.md) | `produce-editorial-reports` | Primary-source verification, calculation reconstruction, and headline-to-ledger traceability. |
 | [Independent review](skills/produce-editorial-reports/references/independent-review.md) | `produce-editorial-reports` | Two-pass isolated subagent review: evidence-first exhibit reading followed by storyline and recommendation challenge. |
-| [Chart selection](skills/design-evidence-exhibits/references/chart-selection.md) | `design-evidence-exhibits` | Nine comparison questions, starting-point encodings, and worked exhibit choices. |
+| [Chart selection](skills/design-evidence-exhibits/references/chart-selection.md) | `design-evidence-exhibits` | Zelazny's five message-to-comparison types, ten comparison questions, starting-point encodings, and worked exhibit choices. |
 | [Financial notation](skills/design-evidence-exhibits/references/financial-notation.md) | `design-evidence-exhibits` | Scenario keys, variance definitions, units, and reconciliation rules for financial exhibits. |
 
 `review-editorial-layout` also includes an offline critique for generic AI-style layouts and typography.
